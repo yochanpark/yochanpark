@@ -11,7 +11,7 @@ Email: x9vsyo@gmail.com
 
 | 프로젝트 | 내용 | 기술 |
 |---|---|---|
-| [teams-work-agent](https://github.com/yochanpark/teams-work-agent) | 전 직장에서 만들었던 Teams 근태 신청, 회의실 예약 에이전트를 개인 프로젝트로 다시 만들었습니다. LLM에는 요청 내용 정리만 맡기고 날짜 계산과 예약 규칙은 코드로 처리합니다. 실제 문장 41개로 평가했습니다. | Node.js, Bot Framework, OpenAI / Gemini API, Adaptive Cards |
+| [teams-work-agent](https://github.com/yochanpark/teams-work-agent) | 사내 서비스로 만들었던 Teams 근태 신청, 회의실 예약 에이전트를 개인 프로젝트로 다시 만들었습니다. LLM에는 요청 내용 정리만 맡기고 날짜 계산과 예약 규칙은 코드로 처리합니다. 실제 문장 41개로 평가했습니다. | Node.js, Bot Framework, OpenAI / Gemini API, Adaptive Cards |
 | [policy-rag](https://github.com/yochanpark/policy-rag) | 사내 규정을 조항 단위로 찾아서 근거 조항을 붙여 답하는 질의응답 예제입니다. 근거가 없으면 답하지 않게 했고, 37개 문항으로 평가했습니다. | Python, Chroma, Gemini API, pytest |
 | [refund-helper](https://github.com/yochanpark/refund-helper) | 헬스장, 학원, 숙박, 예식 등을 취소할 때 공식 기준으로 환불 금액을 계산하는 웹 페이지입니다. 글 읽기는 AI에, 계산은 코드에 맡기고 상담 글 40건으로 비교 평가했습니다. ([써 보기](https://yochanpark.github.io/refund-helper/site/)) | HTML, CSS, JavaScript, Node.js |
 | [dev-study-log](https://github.com/yochanpark/dev-study-log) | 업무 외에 공부하면서 만든 작은 프로젝트 모음입니다. Node.js + MSSQL 회원관리 웹앱, LLM 웹 채팅, 웹 서버에서 RPA 봇 실행, Puppeteer, Google Apps Script | Node.js, MSSQL, JavaScript |
